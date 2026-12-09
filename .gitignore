@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Datos generados en ejecución (se recrean desde la semilla)
+data/*.db
+data/*.db-journal
+data/models/
+
+# Configuración local y secretos
+.env
+.streamlit/secrets.toml
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
